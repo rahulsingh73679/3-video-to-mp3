@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Video → MP3 Converter</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/@ffmpeg/ffmpeg@0.12.6/dist/ffmpeg.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚡ Video → MP3 Converter</h1>
+
+<div id="dropzone">
+<p>Drag & Drop Video Here</p>
+<p>or</p>
+<input type="file" id="fileInput">
+</div>
+
+<button id="convertBtn">Convert</button>
+
+<div class="progress">
+<div id="bar"></div>
+</div>
+
+<p id="status"></p>
+
+<a id="downloadBtn">Download MP3</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
